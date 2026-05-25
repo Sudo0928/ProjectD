@@ -820,7 +820,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `lib/themes/fallback.ts`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 9. Firebase Auth providers + 로그인/회원가입 페이지
+- [x] 9. Firebase Auth providers + 로그인/회원가입 페이지
 
   **What to do**:
   - `lib/auth/providers.ts`: Google, Apple, Email/Password, Anonymous 프로바이더 헬퍼 함수
@@ -905,7 +905,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `lib/auth/*`, `app/[locale]/(auth)/*`, `hooks/useAuth.ts`
   - Pre-commit: `npx tsc --noEmit && npm run lint`
 
-- [ ] 10. User profile Firestore 동기화 훅 + Auth state 전역
+- [x] 10. User profile Firestore 동기화 훅 + Auth state 전역
 
   **What to do**:
   - `hooks/useAuth.ts` 확장: Auth state 변경 시 `users/{uid}` 문서 upsert (displayName, email, locale, createdGroupCount=0)
@@ -980,7 +980,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `lib/auth/syncUserDoc.ts`, `hooks/useAuth.ts`, `app/[locale]/layout.tsx`, `components/AuthProvider.tsx`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 11. 언어 스위처 UI + locale 지속
+- [x] 11. 언어 스위처 UI + locale 지속
 
   **What to do**:
   - `components/LanguageSwitcher.tsx` (client): 4개 언어 드롭다운, 현재 locale 표시
@@ -1058,7 +1058,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `components/LanguageSwitcher.tsx`, `app/[locale]/layout.tsx` (헤더 마운트)
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 12. Cloud Functions 프로젝트 설정
+- [x] 12. Cloud Functions 프로젝트 설정
 
   **What to do**:
   - `functions/` 디렉토리 생성: `package.json`, `tsconfig.json`, `src/index.ts`
@@ -1133,7 +1133,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `functions/package.json`, `functions/tsconfig.json`, `functions/src/index.ts`, `firebase.json`, `.firebaserc`, `.gitignore`
   - Pre-commit: `cd functions && npx tsc --noEmit`
 
-- [ ] 13. 이미지 압축 + EXIF strip 유틸리티
+- [x] 13. 이미지 압축 + EXIF strip 유틸리티
 
   **What to do**:
   - `lib/image/compress.ts`: `compressImage(file: File): Promise<Blob>`

@@ -1,0 +1,5 @@
+syncUserDoc(user, locale?) performs an idempotent Firestore upsert for users/{uid}.
+
+It writes uid, displayName, email, locale, isAnonymous, createdGroupCount, and createdAt with setDoc(..., { merge: true }).
+Because merge is enabled, existing createdAt and createdGroupCount values are preserved while profile fields stay in sync when auth state changes.
+The provider calls sync only from onAuthStateChanged, so we do not re-fetch the user doc on every page load.

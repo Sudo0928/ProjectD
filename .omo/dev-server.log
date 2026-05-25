@@ -5,13 +5,13 @@
 ▲ Next.js 16.2.6 (Turbopack)
 - Local:         http://localhost:3000
 - Network:       http://192.168.219.105:3000
-✓ Ready in 380ms
+✓ Ready in 304ms
 ⨯ Another next dev server is already running.
 
 - Local:        http://localhost:3001
-- PID:          27316
+- PID:          35560
 - Dir:          C:\Users\duarl\Documents\ClaudeCode\ProjectD
 - Log:          .next\dev\logs\next-development.log
 
-Run taskkill /PID 27316 /F to stop it.
+Run taskkill /PID 35560 /F to stop it.
 [?25h

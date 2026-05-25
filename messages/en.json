@@ -20,7 +20,9 @@
     "displayName": "Display Name",
     "signUp": "Sign Up",
     "alreadyHaveAccount": "Already have an account?",
-    "displayNameRequired": "Display name is required"
+    "displayNameRequired": "Display name is required",
+    "requiresAccount": "Account Required",
+    "requiresAccountDesc": "You need an account to create or join groups."
   },
   "groups": {
     "myGroups": "My Groups",

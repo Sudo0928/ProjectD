@@ -22,6 +22,19 @@
       "status": "completed",
       "ended_at": "2026-05-25T16:22:10.443Z",
       "elapsed_ms": 692837
+    },
+    "todo:9": {
+      "task_key": "todo:9",
+      "task_label": "9",
+      "task_title": "Firebase Auth providers + 로그인/회원가입 페이지",
+      "session_id": "ses_1a009f1a1ffeLepZSb0BDqQNpR",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-05-25T16:40:53.491Z",
+      "started_at": "2026-05-25T16:39:59.986Z",
+      "status": "completed",
+      "ended_at": "2026-05-25T16:40:53.491Z",
+      "elapsed_ms": 53505
     }
   },
   "schema_version": 2,
@@ -31,7 +44,7 @@
       "active_plan": "C:/Users/duarl/Documents/ClaudeCode/ProjectD/.omo/plans/group-diary-app.md",
       "plan_name": "group-diary-app",
       "started_at": "2026-05-25T15:04:39.051Z",
-      "updated_at": "2026-05-25T16:22:10.443Z",
+      "updated_at": "2026-05-25T16:40:53.491Z",
       "session_ids": [
         "ses_1a11a6b0bffefKbqdGFxMFoCgW"
       ],
@@ -52,10 +65,23 @@
           "status": "completed",
           "ended_at": "2026-05-25T16:22:10.443Z",
           "elapsed_ms": 692837
+        },
+        "todo:9": {
+          "task_key": "todo:9",
+          "task_label": "9",
+          "task_title": "Firebase Auth providers + 로그인/회원가입 페이지",
+          "session_id": "ses_1a009f1a1ffeLepZSb0BDqQNpR",
+          "agent": "Sisyphus-Junior",
+          "category": "unspecified-high",
+          "updated_at": "2026-05-25T16:40:53.491Z",
+          "started_at": "2026-05-25T16:39:59.986Z",
+          "status": "completed",
+          "ended_at": "2026-05-25T16:40:53.491Z",
+          "elapsed_ms": 53505
         }
       }
     }
   },
   "active_work_id": "group-diary-app-legacy",
-  "updated_at": "2026-05-25T16:22:10.443Z"
+  "updated_at": "2026-05-25T16:40:53.491Z"
 }

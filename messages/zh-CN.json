@@ -20,7 +20,9 @@
     "displayName": "显示名称",
     "signUp": "注册",
     "alreadyHaveAccount": "已经有账号？",
-    "displayNameRequired": "显示名称为必填项"
+    "displayNameRequired": "显示名称为必填项",
+    "requiresAccount": "需要账户",
+    "requiresAccountDesc": "您需要一个账户来创建或加入群组。"
   },
   "groups": {
     "myGroups": "我的群组",

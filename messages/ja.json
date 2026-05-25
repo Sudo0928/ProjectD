@@ -20,7 +20,9 @@
     "displayName": "表示名",
     "signUp": "新規登録",
     "alreadyHaveAccount": "すでにアカウントをお持ちですか？",
-    "displayNameRequired": "表示名は必須です"
+    "displayNameRequired": "表示名は必須です",
+    "requiresAccount": "アカウントが必要です",
+    "requiresAccountDesc": "グループを作成または参加するにはアカウントが必要です。"
   },
   "groups": {
     "myGroups": "マイグループ",
