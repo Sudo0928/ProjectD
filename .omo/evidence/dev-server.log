@@ -55,3 +55,176 @@ To help make Turbopack better, report this error by ]8;;https://bugs.nextjs.org
   21 | export const storage = getStorage(app);
   22 |
  GET /manifest.webmanifest 404 in 747ms (next.js: 705ms, generate-params: 326ms, application-code: 43ms)
+ GET /en/signup 200 in 118ms (next.js: 10ms, proxy.ts: 6ms, generate-params: 5ms, application-code: 101ms)
+ GET /en/signup 200 in 223ms (next.js: 11ms, proxy.ts: 7ms, generate-params: 36µs, application-code: 205ms)
+ GET /en/signup 200 in 223ms (next.js: 28ms, proxy.ts: 8ms, generate-params: 32µs, application-code: 187ms)
+ GET /en/signup 200 in 250ms (next.js: 55ms, proxy.ts: 9ms, generate-params: 46µs, application-code: 186ms)
+ GET /en/signup 200 in 250ms (next.js: 81ms, proxy.ts: 10ms, generate-params: 40µs, application-code: 158ms)
+ GET /en/signup 200 in 249ms (next.js: 102ms, proxy.ts: 12ms, generate-params: 16µs, application-code: 136ms)
+ GET /en/signup 200 in 248ms (next.js: 151ms, proxy.ts: 4ms, generate-params: 39µs, application-code: 93ms)
+ GET /en/signup 200 in 218ms (next.js: 10ms, proxy.ts: 5ms, generate-params: 33µs, application-code: 203ms)
+ GET /en/signup 200 in 217ms (next.js: 31ms, proxy.ts: 6ms, generate-params: 31µs, application-code: 180ms)
+ GET /en/signup 200 in 205ms (next.js: 109ms, proxy.ts: 9ms, generate-params: 40µs, application-code: 88ms)
+ GET /en/signup 200 in 206ms (next.js: 88ms, proxy.ts: 7ms, generate-params: 30µs, application-code: 111ms)
+ GET /en/signup 200 in 208ms (next.js: 65ms, proxy.ts: 7ms, generate-params: 8ms, application-code: 136ms)
+ GET /en/signup 200 in 189ms (next.js: 124ms, proxy.ts: 29ms, generate-params: 31µs, application-code: 36ms)
+ GET /en/signup 200 in 104ms (next.js: 14ms, proxy.ts: 4ms, generate-params: 7ms, application-code: 86ms)
+ GET /en/signup 200 in 206ms (next.js: 8ms, proxy.ts: 6ms, generate-params: 14µs, application-code: 192ms)
+ GET /en/signup 200 in 213ms (next.js: 49ms, proxy.ts: 11ms, generate-params: 22µs, application-code: 153ms)
+ GET /en/signup 200 in 215ms (next.js: 27ms, proxy.ts: 11ms, generate-params: 21µs, application-code: 178ms)
+ GET /en/signup 200 in 213ms (next.js: 69ms, proxy.ts: 11ms, generate-params: 87µs, application-code: 134ms)
+ GET /en/signup 200 in 212ms (next.js: 88ms, proxy.ts: 11ms, generate-params: 27µs, application-code: 113ms)
+ GET /en/signup 200 in 238ms (next.js: 143ms, proxy.ts: 4ms, generate-params: 24µs, application-code: 91ms)
+ GET /en/signup 200 in 187ms (next.js: 13ms, proxy.ts: 6ms, generate-params: 12µs, application-code: 168ms)
+ GET /en/signup 200 in 179ms (next.js: 40ms, proxy.ts: 6ms, generate-params: 21µs, application-code: 133ms)
+ GET /en/signup 200 in 205ms (next.js: 24ms, proxy.ts: 30ms, generate-params: 19µs, application-code: 151ms)
+ GET /en/signup 200 in 176ms (next.js: 62ms, proxy.ts: 7ms, generate-params: 6ms, application-code: 106ms)
+ GET /en/signup 200 in 174ms (next.js: 81ms, proxy.ts: 7ms, generate-params: 16µs, application-code: 86ms)
+ GET /en/signup 200 in 176ms (next.js: 35ms, proxy.ts: 48ms, generate-params: 34µs, application-code: 93ms)
+ GET /en/signup 200 in 211ms (next.js: 17ms, proxy.ts: 4ms, generate-params: 27µs, application-code: 190ms)
+ GET /en/signup 200 in 233ms (next.js: 30ms, proxy.ts: 34ms, generate-params: 23µs, application-code: 169ms)
+ GET /en/signup 200 in 230ms (next.js: 57ms, proxy.ts: 32ms, generate-params: 30µs, application-code: 141ms)
+ GET /en/signup 200 in 201ms (next.js: 85ms, proxy.ts: 6ms, generate-params: 18µs, application-code: 109ms)
+ GET /en/signup 200 in 199ms (next.js: 104ms, proxy.ts: 6ms, generate-params: 24µs, application-code: 89ms)
+ GET /en/signup 200 in 194ms (next.js: 75ms, proxy.ts: 9ms, generate-params: 19µs, application-code: 110ms)
+ GET /en/signup 200 in 208ms (next.js: 16ms, proxy.ts: 5ms, generate-params: 14µs, application-code: 187ms)
+ GET /en/signup 200 in 226ms (next.js: 58ms, proxy.ts: 4ms, generate-params: 7ms, application-code: 165ms)
+ GET /en/signup 200 in 228ms (next.js: 52ms, proxy.ts: 27ms, generate-params: 24µs, application-code: 149ms)
+ GET /en/signup 200 in 202ms (next.js: 70ms, proxy.ts: 10ms, generate-params: 36µs, application-code: 122ms)
+ GET /en/signup 200 in 203ms (next.js: 99ms, proxy.ts: 9ms, generate-params: 25µs, application-code: 95ms)
+ GET /en/signup 200 in 238ms (next.js: 59ms, proxy.ts: 32ms, generate-params: 23µs, application-code: 147ms)
+ GET /en/signup 200 in 191ms (next.js: 16ms, proxy.ts: 27ms, generate-params: 13µs, application-code: 148ms)
+ GET /en/signup 200 in 186ms (next.js: 40ms, proxy.ts: 4ms, generate-params: 14µs, application-code: 142ms)
+ GET /en/signup 200 in 184ms (next.js: 43ms, proxy.ts: 25ms, generate-params: 17µs, application-code: 115ms)
+ GET /en/signup 200 in 162ms (next.js: 62ms, proxy.ts: 5ms, generate-params: 13µs, application-code: 96ms)
+ GET /en/signup 200 in 158ms (next.js: 90ms, proxy.ts: 4ms, generate-params: 14µs, application-code: 64ms)
+ GET /en/signup 200 in 80ms (next.js: 12ms, proxy.ts: 7ms, generate-params: 22µs, application-code: 60ms)
+ GET /en/signup 200 in 65ms (next.js: 17ms, proxy.ts: 21ms, generate-params: 4ms, application-code: 27ms)
+Persisting failed: Unable to write SST file 00000419.sst
+
+Caused by:
+    지정된 경로를 찾을 수 없습니다. (os error 3)
+Persisting failed: Another write batch or compaction is already active (Only a single write operations is allowed at a time)
+Compaction failed: Another write batch or compaction is already active (Only a single write operations is allowed at a time)
+
+thread 'tokio-runtime-worker' (31436) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "DirectoryTree::into_plain", global_name: "next_core::app_structure::DirectoryTree::into_plain", .. }, this: Some(RawVc::TaskCell(211760, "next_core::app_structure::DirectoryTree#0")), arg: () } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000300.meta
+    1: Unable to open static sorted file 00000296.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000296.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'tokio-runtime-worker' (27268) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:197:17:
+Failed to restore task data (corrupted database or bug): Data for TaskId 211770)
+
+Caused by:
+    0: Looking up task storage for TaskId 211770 from database failed
+    1: Unable to open static sorted file referenced from 00000384.meta
+    2: Unable to open static sorted file 00000380.sst
+    3: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000380.sst
+    4: 지정된 경로를 찾을 수 없습니다. (os error 3)
+
+thread 'tokio-runtime-worker' (26444) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:197:17:
+Failed to restore task data (corrupted database or bug): Meta for TaskId 269)
+
+Caused by:
+    0: Looking up task storage for TaskId 269 from database failed
+    1: Unable to open static sorted file referenced from 00000014.meta
+    2: Unable to open static sorted file 00000010.sst
+    3: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000010.sst
+    4: 지정된 경로를 찾을 수 없습니다. (os error 3)
+
+thread '<unnamed>' (4464) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "get_source_map_rope_operation", global_name: "next_napi_bindings::next_api::project::get_source_map_rope_operation", .. }, this: None, arg: (ResolvedVc(RawVc::TaskCell(1, "next_api::project::ProjectContainer#0")), "file://C:\\Users\\duarl\\Documents\\ClaudeCode\\ProjectD\\node_modules\\next\\dist\\trace\\trace.js") } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000220.meta
+    1: Unable to open static sorted file 00000216.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000216.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\server\edge\chunks\node_modules_0pc5ao8._.js'
+    at ignore-listed frames
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+
+thread '<unnamed>' (4464) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "get_source_map_rope_operation", global_name: "next_napi_bindings::next_api::project::get_source_map_rope_operation", .. }, this: None, arg: (ResolvedVc(RawVc::TaskCell(1, "next_api::project::ProjectContainer#0")), "file://C:\\Users\\duarl\\Documents\\ClaudeCode\\ProjectD\\node_modules\\next\\dist\\trace\\trace.js") } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000220.meta
+    1: Unable to open static sorted file 00000216.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000216.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\server\edge\chunks\node_modules_0pc5ao8._.js'
+    at ignore-listed frames
+
+thread '<unnamed>' (4464) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "get_source_map_rope_operation", global_name: "next_napi_bindings::next_api::project::get_source_map_rope_operation", .. }, this: None, arg: (ResolvedVc(RawVc::TaskCell(1, "next_api::project::ProjectContainer#0")), "file://C:\\Users\\duarl\\Documents\\ClaudeCode\\ProjectD\\node_modules\\next\\dist\\trace\\trace.js") } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000220.meta
+    1: Unable to open static sorted file 00000216.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000216.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\server\edge\chunks\node_modules_0pc5ao8._.js'
+    at ignore-listed frames
+
+thread '<unnamed>' (4464) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "get_source_map_rope_operation", global_name: "next_napi_bindings::next_api::project::get_source_map_rope_operation", .. }, this: None, arg: (ResolvedVc(RawVc::TaskCell(1, "next_api::project::ProjectContainer#0")), "file://C:\\Users\\duarl\\Documents\\ClaudeCode\\ProjectD\\node_modules\\next\\dist\\trace\\trace.js") } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000220.meta
+    1: Unable to open static sorted file 00000216.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000216.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\server\edge\chunks\node_modules_0pc5ao8._.js'
+    at ignore-listed frames
+
+thread '<unnamed>' (4464) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "get_source_map_rope_operation", global_name: "next_napi_bindings::next_api::project::get_source_map_rope_operation", .. }, this: None, arg: (ResolvedVc(RawVc::TaskCell(1, "next_api::project::ProjectContainer#0")), "file://C:\\Users\\duarl\\Documents\\ClaudeCode\\ProjectD\\node_modules\\next\\dist\\trace\\trace.js") } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000220.meta
+    1: Unable to open static sorted file 00000216.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000216.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\server\edge\chunks\node_modules_0pc5ao8._.js'
+    at ignore-listed frames
+
+thread '<unnamed>' (4464) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "get_source_map_rope_operation", global_name: "next_napi_bindings::next_api::project::get_source_map_rope_operation", .. }, this: None, arg: (ResolvedVc(RawVc::TaskCell(1, "next_api::project::ProjectContainer#0")), "file://C:\\Users\\duarl\\Documents\\ClaudeCode\\ProjectD\\node_modules\\next\\dist\\trace\\trace.js") } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000220.meta
+    1: Unable to open static sorted file 00000216.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000216.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\server\edge\chunks\node_modules_0pc5ao8._.js'
+    at ignore-listed frames
+
+thread '<unnamed>' (4464) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "get_source_map_rope_operation", global_name: "next_napi_bindings::next_api::project::get_source_map_rope_operation", .. }, this: None, arg: (ResolvedVc(RawVc::TaskCell(1, "next_api::project::ProjectContainer#0")), "file://C:\\Users\\duarl\\Documents\\ClaudeCode\\ProjectD\\node_modules\\next\\dist\\trace\\trace.js") } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000220.meta
+    1: Unable to open static sorted file 00000216.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000216.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+⨯ Error: ENOENT: no such file or directory, open 'C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\server\edge\chunks\node_modules_0pc5ao8._.js'
+    at ignore-listed frames
+
+thread 'tokio-runtime-worker' (42456) panicked at turbopack\crates\turbo-tasks-backend\src\backend\operation\mod.rs:619:14:
+Failed to lookup task ids: Looking up task id for CachedTaskType { native_fn: NativeFunction { name: "DirectoryTree::into_plain", global_name: "next_core::app_structure::DirectoryTree::into_plain", .. }, this: Some(RawVc::TaskCell(211760, "next_core::app_structure::DirectoryTree#0")), arg: () } from database failed
+
+Caused by:
+    0: Unable to open static sorted file referenced from 00000300.meta
+    1: Unable to open static sorted file 00000296.sst
+    2: Failed to open SST file C:\Users\duarl\Documents\ClaudeCode\ProjectD\.next\dev\cache/turbopack\ee6e79b1\00000296.sst
+    3: 지정된 경로를 찾을 수 없습니다. (os error 3)
+Persisting failed: Another write batch or compaction is already active (Only a single write operations is allowed at a time)
+Compaction failed: Another write batch or compaction is already active (Only a single write operations is allowed at a time)
+  Reload env: .env.local
+Persisting failed: Another write batch or compaction is already active (Only a single write operations is allowed at a time)
+Compaction failed: Another write batch or compaction is already active (Only a single write operations is allowed at a time)

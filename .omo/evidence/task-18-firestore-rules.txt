@@ -1,0 +1,54 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper: check if user is authenticated.
+    function isAuth() {
+      return request.auth != null;
+    }
+
+    // Helper: check if user is authenticated and not anonymous.
+    function isNotAnon() {
+      return request.auth != null &&
+             request.auth.token.firebase.sign_in_provider != 'anonymous';
+    }
+
+    // Helper: check if authenticated user owns the requested user document.
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // users/{uid}
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) && isNotAnon();
+      allow update: if isOwner(uid) &&
+                       !('createdGroupCount' in request.resource.data.diff(resource.data).affectedKeys());
+      allow delete: if false;
+    }
+
+    // groups/{groupId}
+    match /groups/{groupId} {
+      allow read: if isAuth() &&
+                     request.auth.uid in resource.data.memberUids;
+
+      allow create: if isNotAnon() &&
+                       request.auth.uid == request.resource.data.adminUid &&
+                       request.resource.data.memberUids.size() == 1 &&
+                       request.resource.data.memberUids[0] == request.auth.uid &&
+                       request.resource.data.memberCount == 1;
+
+      allow update: if isAuth() &&
+                       request.auth.uid in resource.data.memberUids &&
+                       !('memberCount' in request.resource.data.diff(resource.data).affectedKeys()) &&
+                       (!('memberUids' in request.resource.data.diff(resource.data).affectedKeys()) || isNotAnon());
+
+      allow delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

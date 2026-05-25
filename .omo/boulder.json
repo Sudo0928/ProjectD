@@ -35,6 +35,19 @@
       "status": "completed",
       "ended_at": "2026-05-25T16:40:53.491Z",
       "elapsed_ms": 53505
+    },
+    "todo:14": {
+      "task_key": "todo:14",
+      "task_label": "14",
+      "task_title": "그룹 생성 흐름 (트랜잭션)",
+      "session_id": "ses_19ffa8af5ffe1s2ztgMGUhXf2U",
+      "agent": "Sisyphus-Junior",
+      "category": "deep",
+      "updated_at": "2026-05-25T16:56:46.209Z",
+      "started_at": "2026-05-25T16:48:21.560Z",
+      "status": "completed",
+      "ended_at": "2026-05-25T16:56:46.209Z",
+      "elapsed_ms": 504649
     }
   },
   "schema_version": 2,
@@ -44,7 +57,7 @@
       "active_plan": "C:/Users/duarl/Documents/ClaudeCode/ProjectD/.omo/plans/group-diary-app.md",
       "plan_name": "group-diary-app",
       "started_at": "2026-05-25T15:04:39.051Z",
-      "updated_at": "2026-05-25T16:40:53.491Z",
+      "updated_at": "2026-05-25T16:56:46.209Z",
       "session_ids": [
         "ses_1a11a6b0bffefKbqdGFxMFoCgW"
       ],
@@ -78,10 +91,23 @@
           "status": "completed",
           "ended_at": "2026-05-25T16:40:53.491Z",
           "elapsed_ms": 53505
+        },
+        "todo:14": {
+          "task_key": "todo:14",
+          "task_label": "14",
+          "task_title": "그룹 생성 흐름 (트랜잭션)",
+          "session_id": "ses_19ffa8af5ffe1s2ztgMGUhXf2U",
+          "agent": "Sisyphus-Junior",
+          "category": "deep",
+          "updated_at": "2026-05-25T16:56:46.209Z",
+          "started_at": "2026-05-25T16:48:21.560Z",
+          "status": "completed",
+          "ended_at": "2026-05-25T16:56:46.209Z",
+          "elapsed_ms": 504649
         }
       }
     }
   },
   "active_work_id": "group-diary-app-legacy",
-  "updated_at": "2026-05-25T16:40:53.491Z"
+  "updated_at": "2026-05-25T16:56:46.209Z"
 }

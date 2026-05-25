@@ -1,0 +1,23 @@
+Task 19: PhotoUpload component + uploadPhoto function
+Date: 2026-05-26
+
+## Files Created
+- lib/photos/uploadPhoto.ts (uploadBytesResumable + Firestore doc creation)
+- components/PhotoUpload.tsx (file select + preview + progress + retry)
+
+## TypeScript Check
+Command: npx tsc --noEmit
+Exit code: 0
+Output: (none — clean)
+
+## Checklist
+[x] data-testid="photo-input" (input[type=file])
+[x] data-testid="upload-progress" (progress percentage div)
+[x] 5MB 초과 → FileTooLargeError → "파일이 너무 큽니다 (최대 5MB)" 에러 메시지
+[x] 업로드 진행률 0→100% 표시 (progress bar + %)
+[x] 완료 후 Firestore groups/{groupId}/days/{date}/photos/{userId} doc 생성
+[x] uploadBytesResumable 사용 (uploadBytes 금지)
+[x] processForUpload() 호출 (EXIF strip + 압축 + 5MB 검사)
+[x] 재시도 버튼 (에러 상태에서 노출)
+[x] 캡션 textarea (최대 200자)
+[x] capture="environment" (모바일 카메라 직접 열기)

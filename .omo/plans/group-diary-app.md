@@ -1202,7 +1202,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `lib/image/*.ts`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 14. 그룹 생성 흐름 (트랜잭션)
+- [x] 14. 그룹 생성 흐름 (트랜잭션)
 
   **What to do**:
   - `app/[locale]/(app)/groups/new/page.tsx`: 그룹 생성 폼 (name, timezone)
@@ -1284,7 +1284,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `app/[locale]/(app)/groups/new/*`, `lib/groups/createGroup.ts`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 15. 그룹 가입 (초대코드 + 링크, capacity 트랜잭션)
+- [x] 15. 그룹 가입 (초대코드 + 링크, capacity 트랜잭션)
 
   **What to do**:
   - `app/[locale]/(app)/groups/join/page.tsx`: 초대코드 입력 폼
@@ -1363,7 +1363,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `app/[locale]/(app)/groups/join/*`, `app/[locale]/(app)/join/[code]/*`, `lib/groups/joinGroup.ts`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 16. 그룹 설정 페이지 (theme toggle, kick, transfer, leave + last-admin block)
+- [x] 16. 그룹 설정 페이지 (theme toggle, kick, transfer, leave + last-admin block)
 
   **What to do**:
   - `app/[locale]/(app)/groups/[id]/settings/page.tsx`: 관리자 전용 페이지
@@ -1441,7 +1441,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `app/[locale]/(app)/groups/[id]/settings/*`, `lib/groups/{kickMember,transferAdmin,leaveGroup}.ts`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 17. 그룹 목록 + 네비게이션
+- [x] 17. 그룹 목록 + 네비게이션
 
   **What to do**:
   - `app/[locale]/(app)/groups/page.tsx`: 사용자의 모든 그룹 카드 그리드
@@ -1511,7 +1511,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `app/[locale]/(app)/groups/page.tsx`, `app/[locale]/(app)/layout.tsx`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 18. Firestore 보안 규칙: users/, groups/
+- [x] 18. Firestore 보안 규칙: users/, groups/
 
   **What to do**:
   - `firestore.rules` 작성 (users/, groups/ 두 컬렉션)
@@ -1585,7 +1585,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `firestore.rules`, `storage.rules`
   - Pre-commit: `firebase emulators:exec --only firestore "echo rules-loaded"`
 
-- [ ] 19. 사진 업로드 컴포넌트 (resumable + EXIF + 압축 통합)
+- [x] 19. 사진 업로드 컴포넌트 (resumable + EXIF + 압축 통합)
 
   **What to do**:
   - `components/PhotoUpload.tsx`: 파일 선택 + 미리보기 + 진행률 + 재시도

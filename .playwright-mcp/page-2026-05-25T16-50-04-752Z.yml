@@ -1,0 +1,106 @@
+- generic [ref=e1]:
+  - generic [active]:
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - navigation [ref=e17]:
+            - button "previous" [disabled] [ref=e18]:
+              - img "previous" [ref=e19]
+            - generic [ref=e21]:
+              - generic [ref=e22]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e23]:
+              - img "next" [ref=e24]
+          - img
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - img [ref=e28]
+            - generic "Latest available version is detected (16.2.6)." [ref=e30]: Next.js 16.2.6
+            - generic [ref=e31]: Turbopack
+          - img
+      - dialog "Runtime FirebaseError" [ref=e33]:
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - generic [ref=e40]: Runtime FirebaseError
+              - generic [ref=e41]:
+                - button "Copy Error Info" [ref=e42] [cursor=pointer]:
+                  - img [ref=e43]
+                - button "No related documentation found" [disabled] [ref=e45]:
+                  - img [ref=e46]
+                - button "Attach Node.js inspector" [ref=e48] [cursor=pointer]:
+                  - img [ref=e49]
+            - generic [ref=e58]: "Firebase: Error (auth/invalid-api-key)."
+          - generic [ref=e59]:
+            - generic [ref=e60]:
+              - paragraph [ref=e62]:
+                - img [ref=e64]
+                - generic [ref=e68]: lib/firebase/client.ts (19:28) @ module evaluation
+                - button "Open in editor" [ref=e69] [cursor=pointer]:
+                  - img [ref=e71]
+              - generic [ref=e74]:
+                - generic [ref=e75]: "17 | const app = getApps().length ? getApp() : initializeApp(firebaseConfig);"
+                - generic [ref=e76]: 18 |
+                - generic [ref=e77]: "> 19 | export const auth = getAuth(app);"
+                - generic [ref=e78]: "| ^"
+                - generic [ref=e79]: 20 | export const db = getFirestore(app);
+                - generic [ref=e80]: 21 | export const storage = getStorage(app);
+                - generic [ref=e81]: 22 |
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - paragraph [ref=e84]:
+                  - text: Call Stack
+                  - generic [ref=e85]: "40"
+                - button "Show 35 ignore-listed frame(s)" [ref=e86] [cursor=pointer]:
+                  - text: Show 35 ignore-listed frame(s)
+                  - img [ref=e87]
+              - generic [ref=e89]:
+                - generic [ref=e90]:
+                  - text: module evaluation
+                  - button "Open module evaluation in editor" [ref=e91] [cursor=pointer]:
+                    - img [ref=e92]
+                - text: lib/firebase/client.ts (19:28)
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - text: module evaluation
+                  - button "Open module evaluation in editor" [ref=e96] [cursor=pointer]:
+                    - img [ref=e97]
+                - text: lib/auth/syncUserDoc.ts (4:1)
+              - generic [ref=e99]:
+                - generic [ref=e100]:
+                  - text: module evaluation
+                  - button "Open module evaluation in editor" [ref=e101] [cursor=pointer]:
+                    - img [ref=e102]
+                - text: components/AuthProvider.tsx (13:1)
+              - generic [ref=e104]:
+                - generic [ref=e105]:
+                  - text: module evaluation
+                  - button "Open module evaluation in editor" [ref=e106] [cursor=pointer]:
+                    - img [ref=e107]
+                - text: app/[locale]/(app)/layout.tsx (6:1)
+              - generic [ref=e109]:
+                - generic [ref=e110]:
+                  - text: LocaleLayout
+                  - button "Open LocaleLayout in editor" [ref=e111] [cursor=pointer]:
+                    - img [ref=e112]
+                - text: app\[locale]\layout.tsx (38:4)
+        - generic [ref=e114]: "1"
+        - generic [ref=e115]: "2"
+    - generic [ref=e120] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=e121]:
+        - img [ref=e122]
+      - generic [ref=e125]:
+        - button "Open issues overlay" [ref=e126]:
+          - generic [ref=e127]:
+            - generic [ref=e128]: "0"
+            - generic [ref=e129]: "1"
+          - generic [ref=e130]: Issue
+        - button "Collapse issues badge" [ref=e131]:
+          - img [ref=e132]
+  - generic [ref=e3]:
+    - img [ref=e4]
+    - heading "This page couldn’t load" [level=1] [ref=e6]
+    - paragraph [ref=e7]: Reload to try again, or go back.
+    - generic [ref=e8]:
+      - button "Reload" [ref=e10] [cursor=pointer]
+      - button "Back" [ref=e11] [cursor=pointer]

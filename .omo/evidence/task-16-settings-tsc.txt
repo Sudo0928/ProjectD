@@ -1,0 +1,16 @@
+task: T16 그룹 설정 페이지 - 강퇴/양도/탈퇴/마지막관리자차단
+date: 2026-05-26
+
+files created:
+  - lib/groups/kickMember.ts
+  - lib/groups/transferAdmin.ts
+  - lib/groups/leaveGroup.ts
+  - app/[locale]/(app)/groups/[id]/settings/page.tsx
+
+npx tsc --noEmit: exit 0 (no errors)
+
+constraints verified:
+  - deleteGroup 함수 없음 (MVP 제외)
+  - LAST_ADMIN_CANNOT_LEAVE: data.adminUid === uid 체크
+  - 비관리자 설정 페이지 접근 → /[locale]/groups/[id] redirect
+  - 모든 Firestore 변경은 runTransaction 사용
