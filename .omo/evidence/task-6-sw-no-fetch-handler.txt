@@ -1,0 +1,2 @@
+grep "fetch" public/sw.js
+no matches

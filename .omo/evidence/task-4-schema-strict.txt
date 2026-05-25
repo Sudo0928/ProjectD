@@ -1,0 +1,7 @@
+TypeScript verification
+
+Command:
+npx tsc --noEmit
+
+Result:
+exit 0

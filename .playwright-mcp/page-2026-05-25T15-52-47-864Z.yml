@@ -1,0 +1,81 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "NeoForge 26.1 Docs 홈으로 이동" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e10]: NeoForge 26.1 Docs
+      - generic [ref=e11]:
+        - button "테마 변경" [disabled]:
+          - img
+        - button "문서" [ref=e12]:
+          - img
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - generic [ref=e16]: v26.1
+      - heading "NeoForge 26.1 모딩 마스터 코스" [level=1] [ref=e17]
+      - paragraph [ref=e18]: 초보자가 단계별로 학습하여 자신만의 모드를 자유롭게 만들 수 있도록 설계된 학습 코스입니다.
+      - generic [ref=e19]:
+        - link "학습 시작하기" [ref=e20] [cursor=pointer]:
+          - /url: /ko/docs/phase-0-setup/01-environment
+        - link "GitHub에서 보기" [ref=e21] [cursor=pointer]:
+          - /url: https://github.com/neoforged/NeoForge
+    - generic [ref=e24]:
+      - generic [ref=e26]:
+        - img [ref=e28]
+        - generic [ref=e30]: 단계별 학습 경로
+        - generic [ref=e31]: Phase 0(환경 설정)부터 Phase 6(배포)까지 순서대로 따라가면 마스터가 됩니다.
+      - generic [ref=e33]:
+        - img [ref=e35]
+        - generic [ref=e38]: 다국어 지원
+        - generic [ref=e39]: 한국어와 영어를 기본 제공하며 점차 확장될 예정입니다.
+      - generic [ref=e41]:
+        - img [ref=e43]
+        - generic [ref=e45]: 최신 표준 기반
+        - generic [ref=e46]: Next.js 16 + Tailwind v4 + shadcn으로 구축된 빠르고 견고한 학습 플랫폼입니다.
+      - generic [ref=e48]:
+        - img [ref=e50]
+        - generic [ref=e53]: 학습 진도 추적
+        - generic [ref=e54]: 내 진도를 기록하고 다음 챕터로 자연스럽게 이어집니다.
+    - generic [ref=e57]:
+      - heading "지금 학습을 시작하세요" [level=2] [ref=e58]
+      - link "Phase 0 — 환경 설정 시작" [ref=e60] [cursor=pointer]:
+        - /url: /ko/docs/phase-0-setup/01-environment
+  - contentinfo [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - link "NeoForge 26.1 Docs 홈으로 이동" [ref=e65] [cursor=pointer]:
+            - /url: /
+            - img [ref=e67]
+            - generic [ref=e70]: NeoForge 26.1 Docs
+          - paragraph [ref=e71]: NeoForge 26.1 모딩 개발 문서 사이트
+          - generic [ref=e72]:
+            - link "GitHub" [ref=e73] [cursor=pointer]:
+              - /url: https://github.com/neoforged/NeoForge
+            - link "Discord" [ref=e74] [cursor=pointer]:
+              - /url: https://discord.neoforged.net
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - heading "문서" [level=3] [ref=e77]
+            - list [ref=e78]:
+              - listitem [ref=e79]:
+                - link "문서" [ref=e80] [cursor=pointer]:
+                  - /url: /ko/docs
+              - listitem [ref=e81]:
+                - link "노트" [ref=e82] [cursor=pointer]:
+                  - /url: /ko/notes
+          - generic [ref=e83]:
+            - heading "GitHub" [level=3] [ref=e84]
+            - list [ref=e85]:
+              - listitem [ref=e86]:
+                - link "GitHub" [ref=e87] [cursor=pointer]:
+                  - /url: https://github.com/neoforged/NeoForge
+              - listitem [ref=e88]:
+                - link "Discord" [ref=e89] [cursor=pointer]:
+                  - /url: https://discord.neoforged.net
+      - generic [ref=e90]:
+        - paragraph [ref=e91]: © 2026 NeoForge 26.1 Docs. 콘텐츠는 MIT 라이선스로 제공됩니다.
+        - paragraph [ref=e92]: Built with Next.js · Tailwind CSS · shadcn/ui
+  - region "Notifications alt+T"
+  - alert [ref=e93]

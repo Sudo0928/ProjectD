@@ -1,0 +1,12 @@
+Locale message keys verified for: ko, en, ja, zh-CN
+
+common: appName, signIn, signOut, create, cancel, save, loading, error, retry
+auth: signInWithGoogle, signInWithApple, signInWithEmail, continueAnonymously, email, password, displayName, signUp, alreadyHaveAccount, displayNameRequired
+groups: myGroups, createGroup, joinGroup, noGroups, inviteCode, groupName, timezone
+today: todayTheme, uploadPhoto, voteYes, voteNo, certified, failed, tie, uploadDeadline, voteDeadline
+
+HTTP checks on dev server returned 200 for:
+/ko
+/en
+/ja
+/zh-CN

@@ -1,0 +1,45 @@
+{
+  "common": {
+    "appName": "Group Diary",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "create": "Create",
+    "cancel": "Cancel",
+    "save": "Save",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry"
+  },
+  "auth": {
+    "signInWithGoogle": "Sign in with Google",
+    "signInWithApple": "Sign in with Apple",
+    "signInWithEmail": "Sign in with Email",
+    "continueAnonymously": "Continue as Guest",
+    "email": "Email",
+    "password": "Password",
+    "displayName": "Display Name",
+    "signUp": "Sign Up",
+    "alreadyHaveAccount": "Already have an account?",
+    "displayNameRequired": "Display name is required"
+  },
+  "groups": {
+    "myGroups": "My Groups",
+    "createGroup": "Create Group",
+    "joinGroup": "Join Group",
+    "noGroups": "No groups yet",
+    "inviteCode": "Invite Code",
+    "groupName": "Group Name",
+    "timezone": "Timezone"
+  },
+  "today": {
+    "todayTheme": "Today's Theme",
+    "uploadPhoto": "Upload Photo",
+    "voteYes": "Yes",
+    "voteNo": "No",
+    "certified": "Certified!",
+    "failed": "Failed",
+    "tie": "Tie - Failed",
+    "uploadDeadline": "Upload by {time}",
+    "voteDeadline": "Vote by {time}"
+  }
+}

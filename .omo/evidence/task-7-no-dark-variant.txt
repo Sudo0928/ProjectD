@@ -1,0 +1,20 @@
+Wave 1 / Task 7 - dark: variant 사용 검증
+==========================================
+
+명령: grep -rn "dark:" app/ components/
+결과: No matches found (0건)
+
+검증 일시: 2026-05-26
+검증 환경: Windows 11, Next.js 16.2.6, Tailwind v4
+
+세부 결과
+---------
+- app/        → 0 matches
+- components/ → 0 matches
+
+부수 검증
+---------
+- npm run build : ✓ Compiled successfully (1164ms)
+- npx tsc --noEmit : ✓ no errors
+
+PWA 라이트 톤 고정 정책에 따라 다크 톤 variant는 사용하지 않음.

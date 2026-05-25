@@ -1,0 +1,21 @@
+Task 8 - Fallback Theme Pool Size Verification
+Date: 2026-05-26
+
+Pool contents: lib/themes/fallback.ts → POOL constant
+Languages: ko, en, ja, zh-CN (4 total)
+Items per language: 20 each
+Total items: 80
+
+pool size check: PASS (all arrays length >= 20)
+
+Topics are daily-life, non-sensitive:
+- Food/drink (lunch, snack, drink)
+- Environment (window view, sky, room corner)
+- Personal items (shoes, mug, desk, plant)
+- Self-expression (selfie, hands, clothing detail)
+- Observations (beautiful thing, colors, impression)
+
+No political, religious, or sensitive topics included.
+All 4 languages are semantically equivalent translations of the same 20 Korean base topics.
+
+npx tsc --noEmit: EXIT 0

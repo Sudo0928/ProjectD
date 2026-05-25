@@ -1,0 +1,19 @@
+Task 8 - Fallback Theme Deterministic Verification
+Date: 2026-05-26
+
+Command:
+node -e "[verification script]"
+
+Results:
+deterministic: PASS
+different dates differ: PASS
+4 languages: PASS
+pool size: PASS
+sample ko: 오늘의 점심 식사
+sample en: Today's lunch
+index for 2026-05-25: 0
+index for 2026-05-26: 1
+
+getFallbackTheme('2026-05-25') called twice → identical result (deterministic)
+getFallbackTheme('2026-05-25') vs getFallbackTheme('2026-05-26') → different results (date-sensitive)
+No Math.random() used. Hash-based seed from dateISO string.

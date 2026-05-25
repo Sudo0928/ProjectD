@@ -1,0 +1,45 @@
+{
+  "common": {
+    "appName": "群组日记",
+    "signIn": "登录",
+    "signOut": "退出登录",
+    "create": "创建",
+    "cancel": "取消",
+    "save": "保存",
+    "loading": "加载中...",
+    "error": "发生错误",
+    "retry": "重试"
+  },
+  "auth": {
+    "signInWithGoogle": "使用 Google 登录",
+    "signInWithApple": "使用 Apple 登录",
+    "signInWithEmail": "使用邮箱登录",
+    "continueAnonymously": "以访客身份继续",
+    "email": "邮箱",
+    "password": "密码",
+    "displayName": "显示名称",
+    "signUp": "注册",
+    "alreadyHaveAccount": "已经有账号？",
+    "displayNameRequired": "显示名称为必填项"
+  },
+  "groups": {
+    "myGroups": "我的群组",
+    "createGroup": "创建群组",
+    "joinGroup": "加入群组",
+    "noGroups": "还没有群组",
+    "inviteCode": "邀请码",
+    "groupName": "群组名称",
+    "timezone": "时区"
+  },
+  "today": {
+    "todayTheme": "今日主题",
+    "uploadPhoto": "上传照片",
+    "voteYes": "是",
+    "voteNo": "否",
+    "certified": "认证成功！",
+    "failed": "失败",
+    "tie": "平票 - 失败",
+    "uploadDeadline": "请在 {time} 前上传",
+    "voteDeadline": "请在 {time} 前投票"
+  }
+}

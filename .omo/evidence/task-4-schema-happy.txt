@@ -1,0 +1,9 @@
+Validation smoke test
+
+Command:
+node -e "const { groupCreateSchema } = require('./schemas/group'); const r1 = groupCreateSchema.safeParse({ name: '우리 모임', timezone: 'Asia/Seoul' }); console.log('valid input:', r1.success ? 'PASS' : 'FAIL'); const r2 = groupCreateSchema.safeParse({ name: 'x', timezone: 'FAKE/Zone' }); console.log('invalid timezone:', !r2.success ? 'PASS' : 'FAIL'); const r3 = groupCreateSchema.safeParse({ name: 'x', timezone: 'Asia/Seoul', extra: 'bad' }); console.log('extra field:', !r3.success ? 'PASS' : 'FAIL');"
+
+Result:
+valid input: PASS
+invalid timezone: PASS
+extra field: PASS
