@@ -38,6 +38,8 @@
     "uploadPhoto": "上传照片",
     "voteYes": "是",
     "voteNo": "否",
+    "ownPhoto": "不能为自己的照片投票",
+    "uploadFirst": "请先上传照片才能投票",
     "certified": "认证成功！",
     "failed": "失败",
     "tie": "平票 - 失败",

@@ -38,6 +38,8 @@
     "uploadPhoto": "사진 업로드",
     "voteYes": "네",
     "voteNo": "아니오",
+    "ownPhoto": "자기 사진에는 투표할 수 없어요",
+    "uploadFirst": "사진을 먼저 업로드해야 투표할 수 있어요",
     "certified": "인증 완료!",
     "failed": "실패",
     "tie": "동점 - 실패",

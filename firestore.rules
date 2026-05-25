@@ -83,6 +83,26 @@ service cloud.firestore {
           allow delete: if isAuth() &&
                          request.auth.uid == userId &&
                          request.time < get(/databases/$(database)/documents/groups/$(groupId)/days/$(date)).data.uploadDeadline;
+
+          // groups/{groupId}/days/{date}/photos/{userId}/votes/{voterId}
+          match /votes/{voterId} {
+            // Members can read votes.
+            allow read: if isAuth() &&
+                           request.auth.uid in get(/databases/$(database)/documents/groups/$(groupId)).data.memberUids;
+
+            // Voters can only vote as themselves, not on their own photo, before the vote deadline,
+            // and only after uploading their own photo for the day.
+            allow create, update: if isAuth() &&
+                                  request.auth.uid == voterId &&
+                                  userId != voterId &&
+                                  request.time < get(/databases/$(database)/documents/groups/$(groupId)/days/$(date)).data.voteDeadline &&
+                                  exists(/databases/$(database)/documents/groups/$(groupId)/days/$(date)/photos/$(voterId));
+
+            // Voters can delete only their own vote before the vote deadline.
+            allow delete: if isAuth() &&
+                             request.auth.uid == voterId &&
+                             request.time < get(/databases/$(database)/documents/groups/$(groupId)/days/$(date)).data.voteDeadline;
+          }
         }
       }
     }

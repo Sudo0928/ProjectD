@@ -2041,7 +2041,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `firestore.rules`, `storage.rules`
   - Pre-commit: `firebase emulators:exec --only firestore "echo rules-ok"`
 
-- [ ] 25. 투표 컴포넌트 (Yes/No + 변경 + 자기투표 차단)
+- [x] 25. 투표 컴포넌트 (Yes/No + 변경 + 자기투표 차단)
 
   **What to do**:
   - `components/VoteButtons.tsx`: 각 사진 카드 하단에 Yes/No 두 버튼
@@ -2117,7 +2117,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `components/VoteButtons.tsx`, `lib/votes/{castVote,changeVote}.ts`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 26. Cloud Function: 투표 카운터 denormalization 트리거
+- [x] 26. Cloud Function: 투표 카운터 denormalization 트리거
 
   **What to do**:
   - `functions/src/voteCounter.ts`:
@@ -2191,7 +2191,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `functions/src/voteCounter.ts`, `functions/src/index.ts`
   - Pre-commit: `cd functions && npx tsc --noEmit`
 
-- [ ] 27. 결과 표시 (마감 후 인증/실패 라벨)
+- [x] 27. 결과 표시 (마감 후 인증/실패 라벨)
 
   **What to do**:
   - `components/ResultBadge.tsx`: 사진 카드 하단 결과 라벨
@@ -2268,7 +2268,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `components/ResultBadge.tsx`, today view 통합
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 28. Firestore 보안 규칙: votes/
+- [x] 28. Firestore 보안 규칙: votes/
 
   **What to do**:
   - `firestore.rules` 확장:

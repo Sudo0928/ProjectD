@@ -61,6 +61,19 @@
       "status": "completed",
       "ended_at": "2026-05-25T20:19:32.193Z",
       "elapsed_ms": 184880
+    },
+    "todo:25": {
+      "task_key": "todo:25",
+      "task_label": "25",
+      "task_title": "투표 컴포넌트 (Yes/No + 변경 + 자기투표 차단)",
+      "session_id": "ses_19f33e086ffe6OK0RBEYg6s7OG",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-05-25T20:24:05.782Z",
+      "started_at": "2026-05-25T20:23:36.606Z",
+      "status": "completed",
+      "ended_at": "2026-05-25T20:24:05.782Z",
+      "elapsed_ms": 29176
     }
   },
   "schema_version": 2,
@@ -70,7 +83,7 @@
       "active_plan": "C:/Users/duarl/Documents/ClaudeCode/ProjectD/.omo/plans/group-diary-app.md",
       "plan_name": "group-diary-app",
       "started_at": "2026-05-25T15:04:39.051Z",
-      "updated_at": "2026-05-25T20:19:32.193Z",
+      "updated_at": "2026-05-25T20:24:05.782Z",
       "session_ids": [
         "ses_1a11a6b0bffefKbqdGFxMFoCgW"
       ],
@@ -130,10 +143,23 @@
           "status": "completed",
           "ended_at": "2026-05-25T20:19:32.193Z",
           "elapsed_ms": 184880
+        },
+        "todo:25": {
+          "task_key": "todo:25",
+          "task_label": "25",
+          "task_title": "투표 컴포넌트 (Yes/No + 변경 + 자기투표 차단)",
+          "session_id": "ses_19f33e086ffe6OK0RBEYg6s7OG",
+          "agent": "Sisyphus-Junior",
+          "category": "unspecified-high",
+          "updated_at": "2026-05-25T20:24:05.782Z",
+          "started_at": "2026-05-25T20:23:36.606Z",
+          "status": "completed",
+          "ended_at": "2026-05-25T20:24:05.782Z",
+          "elapsed_ms": 29176
         }
       }
     }
   },
   "active_work_id": "group-diary-app-legacy",
-  "updated_at": "2026-05-25T20:19:32.193Z"
+  "updated_at": "2026-05-25T20:24:05.782Z"
 }

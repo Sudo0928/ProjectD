@@ -1,0 +1,13 @@
+Task: T25 VoteButtons (Yes/No + 자기투표차단 + 미업로드차단)
+Date: 2026-05-26
+
+$ npx tsc --noEmit
+EXIT:0
+
+Files created/modified:
+- lib/votes/castVote.ts (신규)
+- components/VoteButtons.tsx (신규)
+- messages/ko.json (+ownPhoto, +uploadFirst)
+- messages/en.json (+ownPhoto, +uploadFirst)
+- messages/ja.json (+ownPhoto, +uploadFirst)
+- messages/zh-CN.json (+ownPhoto, +uploadFirst)

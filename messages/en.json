@@ -38,6 +38,8 @@
     "uploadPhoto": "Upload Photo",
     "voteYes": "Yes",
     "voteNo": "No",
+    "ownPhoto": "You can't vote on your own photo",
+    "uploadFirst": "Upload your photo first to vote",
     "certified": "Certified!",
     "failed": "Failed",
     "tie": "Tie - Failed",
