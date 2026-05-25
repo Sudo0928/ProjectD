@@ -42,6 +42,12 @@
     "failed": "失败",
     "tie": "平票 - 失败",
     "uploadDeadline": "请在 {time} 前上传",
-    "voteDeadline": "请在 {time} 前投票"
+    "voteDeadline": "请在 {time} 前投票",
+    "members": "成员",
+    "noPhotosYet": "今天还没有照片",
+    "changeMode": "今日模式",
+    "modeTheme": "主题",
+    "modeFreeWithVote": "自由 + 投票",
+    "modeFreeNoVote": "自由（无投票）"
   }
 }

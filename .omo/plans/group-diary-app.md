@@ -1667,7 +1667,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `components/PhotoUpload.tsx`, `lib/photos/uploadPhoto.ts`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 20. Cloud Function: 스케줄 UTC cron + 그룹별 타임존 fan-out
+- [x] 20. Cloud Function: 스케줄 UTC cron + 그룹별 타임존 fan-out
 
   **What to do**:
   - `functions/src/scheduler.ts`:
@@ -1743,7 +1743,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `functions/src/scheduler.ts`, `functions/src/index.ts`
   - Pre-commit: `cd functions && npx tsc --noEmit`
 
-- [ ] 21. OpenAI 주제 생성 (재시도 + 폴백 풀)
+- [x] 21. OpenAI 주제 생성 (재시도 + 폴백 풀)
 
   **What to do**:
   - `functions/src/openai.ts`:
@@ -1816,7 +1816,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `functions/src/openai.ts`
   - Pre-commit: `cd functions && npx tsc --noEmit`
 
-- [ ] 22. 오늘 화면 (주제 + 멤버 아바타 + 활동 보드)
+- [x] 22. 오늘 화면 (주제 + 멤버 아바타 + 활동 보드)
 
   **What to do**:
   - `app/[locale]/(app)/groups/[id]/page.tsx`: 그룹의 "오늘" 화면 (기본 라우트)
@@ -1893,7 +1893,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `app/[locale]/(app)/groups/[id]/page.tsx`, `components/{TodayHeader,MemberStrip,PhotoGrid,ModeSelector}.tsx`
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 23. 사진 라이프사이클 (업로드 + 캡션 + 교체-투표초기화 + 자가삭제)
+- [x] 23. 사진 라이프사이클 (업로드 + 캡션 + 교체-투표초기화 + 자가삭제)
 
   **What to do**:
   - `lib/photos/replacePhoto.ts`: 사진 교체 트랜잭션
@@ -1967,7 +1967,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `lib/photos/{replacePhoto,deletePhoto}.ts`, UI 통합
   - Pre-commit: `npx tsc --noEmit`
 
-- [ ] 24. Firestore 보안 규칙: days/, photos/
+- [x] 24. Firestore 보안 규칙: days/, photos/
 
   **What to do**:
   - `firestore.rules` 확장:

@@ -48,6 +48,19 @@
       "status": "completed",
       "ended_at": "2026-05-25T16:56:46.209Z",
       "elapsed_ms": 504649
+    },
+    "todo:20": {
+      "task_key": "todo:20",
+      "task_label": "20",
+      "task_title": "Cloud Function: 스케줄 UTC cron + 그룹별 타임존 fan-out",
+      "session_id": "ses_19f3c525fffe75trFXCB1BuBH0",
+      "agent": "Sisyphus-Junior",
+      "category": "ultrabrain",
+      "updated_at": "2026-05-25T20:19:32.193Z",
+      "started_at": "2026-05-25T20:16:27.313Z",
+      "status": "completed",
+      "ended_at": "2026-05-25T20:19:32.193Z",
+      "elapsed_ms": 184880
     }
   },
   "schema_version": 2,
@@ -57,7 +70,7 @@
       "active_plan": "C:/Users/duarl/Documents/ClaudeCode/ProjectD/.omo/plans/group-diary-app.md",
       "plan_name": "group-diary-app",
       "started_at": "2026-05-25T15:04:39.051Z",
-      "updated_at": "2026-05-25T16:56:46.209Z",
+      "updated_at": "2026-05-25T20:19:32.193Z",
       "session_ids": [
         "ses_1a11a6b0bffefKbqdGFxMFoCgW"
       ],
@@ -104,10 +117,23 @@
           "status": "completed",
           "ended_at": "2026-05-25T16:56:46.209Z",
           "elapsed_ms": 504649
+        },
+        "todo:20": {
+          "task_key": "todo:20",
+          "task_label": "20",
+          "task_title": "Cloud Function: 스케줄 UTC cron + 그룹별 타임존 fan-out",
+          "session_id": "ses_19f3c525fffe75trFXCB1BuBH0",
+          "agent": "Sisyphus-Junior",
+          "category": "ultrabrain",
+          "updated_at": "2026-05-25T20:19:32.193Z",
+          "started_at": "2026-05-25T20:16:27.313Z",
+          "status": "completed",
+          "ended_at": "2026-05-25T20:19:32.193Z",
+          "elapsed_ms": 184880
         }
       }
     }
   },
   "active_work_id": "group-diary-app-legacy",
-  "updated_at": "2026-05-25T16:56:46.209Z"
+  "updated_at": "2026-05-25T20:19:32.193Z"
 }

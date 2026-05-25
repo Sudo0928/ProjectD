@@ -42,6 +42,12 @@
     "failed": "실패",
     "tie": "동점 - 실패",
     "uploadDeadline": "{time}까지 업로드",
-    "voteDeadline": "{time}까지 투표"
+    "voteDeadline": "{time}까지 투표",
+    "members": "멤버",
+    "noPhotosYet": "오늘은 아직 사진이 없습니다",
+    "changeMode": "오늘의 모드",
+    "modeTheme": "주제",
+    "modeFreeWithVote": "자유 + 투표",
+    "modeFreeNoVote": "자유 (투표 없음)"
   }
 }

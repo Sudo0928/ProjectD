@@ -45,6 +45,46 @@ service cloud.firestore {
                        (!('memberUids' in request.resource.data.diff(resource.data).affectedKeys()) || isNotAnon());
 
       allow delete: if false;
+
+      // groups/{groupId}/days/{date}
+      match /days/{date} {
+        // Members can read day documents.
+        allow read: if isAuth() &&
+                       request.auth.uid in get(/databases/$(database)/documents/groups/$(groupId)).data.memberUids;
+
+        // Day documents are created by Cloud Functions with the Admin SDK only.
+        allow create: if false;
+
+        // Group admins can update only the mode field for theme toggles.
+        allow update: if isAuth() &&
+                        request.auth.uid == get(/databases/$(database)/documents/groups/$(groupId)).data.adminUid &&
+                        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['mode']);
+
+        // Clients cannot delete day documents.
+        allow delete: if false;
+
+        // groups/{groupId}/days/{date}/photos/{userId}
+        match /photos/{userId} {
+          // Members can read submitted photos.
+          allow read: if isAuth() &&
+                         request.auth.uid in get(/databases/$(database)/documents/groups/$(groupId)).data.memberUids;
+
+          // Owners can create their own photo before the upload deadline.
+          allow create: if isAuth() &&
+                         request.auth.uid == userId &&
+                         request.time < get(/databases/$(database)/documents/groups/$(groupId)/days/$(date)).data.uploadDeadline;
+
+          // Owners can update their own photo before the upload deadline.
+          allow update: if isAuth() &&
+                         request.auth.uid == userId &&
+                         request.time < get(/databases/$(database)/documents/groups/$(groupId)/days/$(date)).data.uploadDeadline;
+
+          // Owners can delete their own photo before the upload deadline.
+          allow delete: if isAuth() &&
+                         request.auth.uid == userId &&
+                         request.time < get(/databases/$(database)/documents/groups/$(groupId)/days/$(date)).data.uploadDeadline;
+        }
+      }
     }
 
     match /{document=**} {

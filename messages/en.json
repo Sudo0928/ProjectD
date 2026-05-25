@@ -42,6 +42,12 @@
     "failed": "Failed",
     "tie": "Tie - Failed",
     "uploadDeadline": "Upload by {time}",
-    "voteDeadline": "Vote by {time}"
+    "voteDeadline": "Vote by {time}",
+    "members": "Members",
+    "noPhotosYet": "No photos yet today",
+    "changeMode": "Today's Mode",
+    "modeTheme": "Theme",
+    "modeFreeWithVote": "Free + Vote",
+    "modeFreeNoVote": "Free (No Vote)"
   }
 }

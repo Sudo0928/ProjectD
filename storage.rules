@@ -2,16 +2,22 @@ rules_version = '2';
 
 service firebase.storage {
   match /b/{bucket}/o {
+    // Helper: verify path filename is exactly the signed-in user's uid plus an extension.
+    function isOwnerPhotoFile(fileName) {
+      return request.auth != null &&
+             fileName.matches(request.auth.uid + '\\.[^/]+');
+    }
+
     // Default deny.
     match /{allPaths=**} {
       allow read, write: if false;
     }
 
     // Group photos: only authenticated users can read, and owners can upload images under 5MB.
-    match /groups/{groupId}/{date}/{userId}.{ext} {
+    match /groups/{groupId}/{date}/{fileName} {
       allow read: if request.auth != null;
       allow write: if request.auth != null &&
-                      request.auth.uid == userId &&
+                      isOwnerPhotoFile(fileName) &&
                       request.resource.size < 5 * 1024 * 1024 &&
                       request.resource.contentType.matches('image/.*');
     }

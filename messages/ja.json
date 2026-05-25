@@ -42,6 +42,12 @@
     "failed": "失敗",
     "tie": "同点 - 失敗",
     "uploadDeadline": "{time}までにアップロード",
-    "voteDeadline": "{time}までに投票"
+    "voteDeadline": "{time}までに投票",
+    "members": "メンバー",
+    "noPhotosYet": "今日の写真はまだありません",
+    "changeMode": "今日のモード",
+    "modeTheme": "テーマ",
+    "modeFreeWithVote": "自由 + 投票",
+    "modeFreeNoVote": "自由（投票なし）"
   }
 }
