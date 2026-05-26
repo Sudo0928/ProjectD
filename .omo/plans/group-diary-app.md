@@ -2696,7 +2696,7 @@ Max Concurrent: 8 (Wave 1)
 > **검증 후 자동 진행 금지. 사용자 명시적 승인 대기.**
 > **F1-F4는 사용자 okay 전까지 절대 체크하지 말 것.** 거부/사용자 피드백 시 → 수정 → 재실행 → 재보고 → okay 대기.
 
-- [ ] F1. **플랜 준수 감사** — `oracle`
+- [x] F1. **플랜 준수 감사** — `oracle`
   플랜을 처음부터 끝까지 읽음. 각 "Must Have"에 대해: 구현 존재 확인 (파일 읽기, curl 엔드포인트, 명령 실행). 각 "Must NOT Have"에 대해: 코드베이스에서 금지 패턴 검색 — 발견 시 file:line으로 거부. `.omo/evidence/` 의 evidence 파일 존재 확인. 산출물을 플랜과 비교.
 
   **Acceptance Criteria**:
@@ -2706,7 +2706,7 @@ Max Concurrent: 8 (Wave 1)
   - [ ] 33개 implementation 태스크의 산출물 파일 모두 git에 존재
   - [ ] Output 형식: `Must Have [N/13] | Must NOT Have [N/15] | Tasks [33/33] | VERDICT: APPROVE/REJECT`
 
-- [ ] F2. **코드 품질 리뷰** — `unspecified-high`
+- [x] F2. **코드 품질 리뷰** — `unspecified-high`
   `npx tsc --noEmit` + `npm run lint` + `npx vitest run` 실행. 모든 변경 파일 검토: `as any`/`@ts-ignore`, 빈 catch, 프로덕션 console.log, 주석처리된 코드, 사용되지 않는 import. AI slop 체크: 과도한 주석, 과도한 추상화, 일반적 이름(data/result/item/temp).
 
   **Acceptance Criteria**:
@@ -2719,7 +2719,7 @@ Max Concurrent: 8 (Wave 1)
   - [ ] `grep -rnE "console\.(log|debug|info)" app/ lib/ components/ functions/src/` 결과 0건 (단, console.error는 허용)
   - [ ] Output 형식: `Build [PASS/FAIL] | Lint [PASS/FAIL] | Tests [N pass/0 fail] | Files [N clean/N issues] | VERDICT`
 
-- [ ] F3. **실제 수동 QA** — `unspecified-high` (+ `playwright` skill)
+- [x] F3. **실제 수동 QA** — `unspecified-high` (+ `playwright` skill)
   깨끗한 상태에서 시작. 모든 태스크의 모든 QA 시나리오 실행 — 정확한 단계 수행, evidence 캡처. 크로스 태스크 통합 테스트 (격리가 아닌 함께 작동). 엣지 케이스: 빈 상태, 잘못된 입력, 빠른 액션. `.omo/evidence/final-qa/` 저장.
 
   **Acceptance Criteria**:
@@ -2731,7 +2731,7 @@ Max Concurrent: 8 (Wave 1)
   - [ ] Firebase Emulator Suite 사용 (프로덕션 미사용)
   - [ ] Output 형식: `Scenarios [N/66+ pass] | Integration [N/5+] | Locales [4/4] | Viewports [2/2] | VERDICT`
 
-- [ ] F4. **범위 충실도 점검** — `deep`
+- [x] F4. **범위 충실도 점검** — `deep`
   각 태스크: "What to do" 읽고, 실제 diff (git log/diff) 읽음. 1:1 확인 — 스펙에 있는 모든 것이 구현됨 (빠진 것 없음), 스펙을 벗어난 것이 구현되지 않음 (creep 없음). "Must NOT do" 준수 확인. 크로스 태스크 오염 탐지: Task N이 Task M의 파일 건드림. 미설명 변경 사항 플래그.
 
   **Acceptance Criteria**:
