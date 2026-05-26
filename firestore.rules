@@ -23,7 +23,11 @@ service cloud.firestore {
     match /users/{uid} {
       allow read: if isOwner(uid);
       allow create: if isOwner(uid) && isNotAnon();
-      allow update: if isOwner(uid);
+      // Allow owner to update, but createdGroupCount can only be incremented by 1 (not arbitrary)
+      allow update: if isOwner(uid) && (
+        !('createdGroupCount' in request.resource.data.diff(resource.data).affectedKeys()) ||
+        request.resource.data.createdGroupCount == resource.data.createdGroupCount + 1
+      );
       allow delete: if false;
     }
 
@@ -39,10 +43,17 @@ service cloud.firestore {
                        request.resource.data.memberCount == 1;
 
       allow update: if isAuth() && (
-                       request.auth.uid in resource.data.memberUids ||
+                       // Existing member updating safe fields (memberCount protected)
+                       (request.auth.uid in resource.data.memberUids &&
+                        !('memberCount' in request.resource.data.diff(resource.data).affectedKeys())) ||
+                       // New member joining: memberCount must be exactly +1
                        (request.auth.uid in request.resource.data.memberUids &&
                         !(request.auth.uid in resource.data.memberUids) &&
-                        request.resource.data.memberCount == resource.data.memberCount + 1)
+                        request.resource.data.memberCount == resource.data.memberCount + 1) ||
+                       // Member leaving: memberCount must be exactly -1
+                       (!(request.auth.uid in request.resource.data.memberUids) &&
+                        request.auth.uid in resource.data.memberUids &&
+                        request.resource.data.memberCount == resource.data.memberCount - 1)
                      );
 
       allow delete: if false;

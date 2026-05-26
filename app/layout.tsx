@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { getLocale } from "next-intl/server";
+import { ServiceWorkerRegistration } from "./sw-register";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -44,6 +45,7 @@ export default async function RootLayout({
       <body className="min-h-screen bg-surface-elevated text-text antialiased">
         <div className="mx-auto flex min-h-screen w-full max-w-md flex-col bg-surface shadow-card">
           {children}
+          <ServiceWorkerRegistration />
         </div>
       </body>
     </html>
