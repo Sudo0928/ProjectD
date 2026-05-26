@@ -51,5 +51,14 @@
     "modeTheme": "主题",
     "modeFreeWithVote": "自由 + 投票",
     "modeFreeNoVote": "自由（无投票）"
+  },
+  "errors": {
+    "title": "发生错误",
+    "description": "请稍后再试",
+    "retry": "重试",
+    "groupNotFound": "未找到群组",
+    "groupNotFoundDesc": "群组可能已被删除或链接无效",
+    "backToGroups": "返回群组列表",
+    "offline": "您当前处于离线状态"
   }
 }

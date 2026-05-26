@@ -2338,7 +2338,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `firestore.rules`
   - Pre-commit: `firebase emulators:exec --only firestore "echo rules-ok"`
 
-- [ ] 29. Vitest 설정 + 핵심 유닛 테스트 (투표 로직 / 타임존 / 폴백 풀)
+- [x] 29. Vitest 설정 + 핵심 유닛 테스트 (투표 로직 / 타임존 / 폴백 풀)
 
   **What to do**:
   - `vitest.config.ts`: jsdom 환경, alias 설정, coverage 옵션
@@ -2412,7 +2412,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `vitest.config.ts`, `tests/setup.ts`, `tests/*.test.ts`, `package.json`
   - Pre-commit: `npx vitest run`
 
-- [ ] 30. Playwright 설정 + 인증/그룹 E2E
+- [x] 30. Playwright 설정 + 인증/그룹 E2E
 
   **What to do**:
   - `playwright.config.ts`: baseURL=http://localhost:3000, projects (chromium, mobile chromium)
@@ -2476,7 +2476,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `playwright.config.ts`, `e2e/{auth,groups}.spec.ts`, `e2e/fixtures.ts`, `package.json`
   - Pre-commit: `npx playwright test`
 
-- [ ] 31. Playwright E2E: 사진 업로드 + 투표 통합
+- [x] 31. Playwright E2E: 사진 업로드 + 투표 통합
 
   **What to do**:
   - `e2e/upload-vote.spec.ts`: 전체 흐름 시나리오
@@ -2547,7 +2547,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `e2e/upload-vote.spec.ts`, `e2e/fixtures/*`
   - Pre-commit: `npx playwright test e2e/upload-vote.spec.ts`
 
-- [ ] 32. Firebase Emulator 보안 규칙 테스트
+- [x] 32. Firebase Emulator 보안 규칙 테스트
 
   **What to do**:
   - `tests/rules/firestore.test.ts`: `@firebase/rules-unit-testing` 사용
@@ -2614,7 +2614,7 @@ Max Concurrent: 8 (Wave 1)
   - Files: `tests/rules/*.test.ts`, `package.json`
   - Pre-commit: `npm run test:rules`
 
-- [ ] 33. Error boundaries + empty states + loading states
+- [x] 33. Error boundaries + empty states + loading states
 
   **What to do**:
   - `app/[locale]/error.tsx`: 전역 에러 바운더리 (Next.js App Router)

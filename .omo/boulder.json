@@ -74,6 +74,19 @@
       "status": "completed",
       "ended_at": "2026-05-25T20:24:05.782Z",
       "elapsed_ms": 29176
+    },
+    "todo:29": {
+      "task_key": "todo:29",
+      "task_label": "29",
+      "task_title": "Vitest 설정 + 핵심 유닛 테스트 (투표 로직 / 타임존 / 폴백 풀)",
+      "session_id": "ses_19f2fafc4ffeplEqDGs44QUakN",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-05-26T01:18:23.150Z",
+      "started_at": "2026-05-26T01:13:26.654Z",
+      "status": "completed",
+      "ended_at": "2026-05-26T01:18:23.150Z",
+      "elapsed_ms": 296496
     }
   },
   "schema_version": 2,
@@ -83,7 +96,7 @@
       "active_plan": "C:/Users/duarl/Documents/ClaudeCode/ProjectD/.omo/plans/group-diary-app.md",
       "plan_name": "group-diary-app",
       "started_at": "2026-05-25T15:04:39.051Z",
-      "updated_at": "2026-05-25T20:24:05.782Z",
+      "updated_at": "2026-05-26T01:18:23.150Z",
       "session_ids": [
         "ses_1a11a6b0bffefKbqdGFxMFoCgW"
       ],
@@ -156,10 +169,23 @@
           "status": "completed",
           "ended_at": "2026-05-25T20:24:05.782Z",
           "elapsed_ms": 29176
+        },
+        "todo:29": {
+          "task_key": "todo:29",
+          "task_label": "29",
+          "task_title": "Vitest 설정 + 핵심 유닛 테스트 (투표 로직 / 타임존 / 폴백 풀)",
+          "session_id": "ses_19f2fafc4ffeplEqDGs44QUakN",
+          "agent": "Sisyphus-Junior",
+          "category": "unspecified-high",
+          "updated_at": "2026-05-26T01:18:23.150Z",
+          "started_at": "2026-05-26T01:13:26.654Z",
+          "status": "completed",
+          "ended_at": "2026-05-26T01:18:23.150Z",
+          "elapsed_ms": 296496
         }
       }
     }
   },
   "active_work_id": "group-diary-app-legacy",
-  "updated_at": "2026-05-25T20:24:05.782Z"
+  "updated_at": "2026-05-26T01:18:23.150Z"
 }

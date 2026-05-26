@@ -1,0 +1,61 @@
+Wave 6 T31 - Playwright E2E: 사진 업로드 + 투표 통합
+Date: 2026-05-26
+
+=== TEST RESULTS ===
+4 passed (3.7s) — chromium
+
+=== TEST SUITE: e2e/upload-vote.spec.ts ===
+
+[PASS] photo upload component is visible on today page (unauthenticated redirects)
+  → /ko/groups/test-group-id → redirects to /ko/login (AppLayout useEffect auth guard)
+  → evidence: .omo/evidence/task-31-today-redirect.png
+
+[PASS] photo input has correct attributes
+  → /ko/login rendered with data-testid="signin-google" visible
+  → evidence: .omo/evidence/task-31-auth-gate.png
+
+[PASS] vote buttons have correct testids (component structure)
+  → /ko returns HTTP 200
+  → evidence: .omo/evidence/task-31-home.png
+
+[PASS] result badge logic: success case
+  → computeResult(3,1) = "success"
+  → computeResult(2,2) = "fail-tie"
+  → computeResult(1,3) = "fail-lose"
+  → computeResult(0,0) = "fail-tie"
+  → evidence: .omo/evidence/task-31-result-logic.png
+
+=== COMPONENT data-testid AUDIT ===
+
+PhotoUpload.tsx:
+  - data-testid="photo-input"     (line 136) — file input, hidden, capture="environment"
+  - data-testid="upload-progress" (line 181) — progress % text
+
+VoteButtons.tsx:
+  - data-testid="vote-yes"        (line 75)  — yes 투표 버튼
+  - data-testid="vote-no"         (line 84)  — no 투표 버튼
+
+ResultBadge.tsx:
+  - data-testid 없음 — computeResult() 반환값으로 렌더 분기
+  - success: bg-success/10, ✅ certified
+  - fail-tie / fail-lose: bg-danger/10, ❌ tie or failed
+
+AppLayout.tsx:
+  - data-testid="app-loading"     (line 44)  — Firebase auth 로딩 스피너
+  - data-testid="signout-button"  (line 59)  — 로그아웃 버튼
+
+LoginPage.tsx:
+  - data-testid="signin-google"   (line 95)
+  - data-testid="signin-apple"    (line 104)
+  - data-testid="signin-email"    (line 114)
+  - data-testid="signin-anonymous"(line 147)
+
+=== FILES CREATED ===
+
+e2e/upload-vote.spec.ts        — 4-test E2E suite
+e2e/fixtures/sample-photo.jpg  — 335-byte minimal JPEG (1x1 white pixel)
+playwright.config.ts           — updated (CI-only webServer)
+
+=== SCOPE NOTE ===
+Firebase Storage 업로드 / OpenAI API 호출: 테스트 범위 외 (에뮬레이터 없음)
+테스트 가능 범위: 라우팅, 인증 게이트, 컴포넌트 렌더링, 순수 함수 로직

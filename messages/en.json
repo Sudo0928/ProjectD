@@ -51,5 +51,14 @@
     "modeTheme": "Theme",
     "modeFreeWithVote": "Free + Vote",
     "modeFreeNoVote": "Free (No Vote)"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "description": "Please try again in a moment",
+    "retry": "Try again",
+    "groupNotFound": "Group not found",
+    "groupNotFoundDesc": "It may have been deleted or the link is invalid",
+    "backToGroups": "Back to groups",
+    "offline": "You are offline"
   }
 }

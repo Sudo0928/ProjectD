@@ -1,0 +1,9 @@
+
+ RUN  v4.1.7 C:/Users/duarl/Documents/ClaudeCode/ProjectD
+
+
+ Test Files  5 passed (5)
+      Tests  98 passed (98)
+   Start at  10:13:09
+   Duration  1.56s (transform 139ms, setup 57ms, import 997ms, tests 60ms, environment 3.49s)
+

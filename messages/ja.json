@@ -51,5 +51,14 @@
     "modeTheme": "テーマ",
     "modeFreeWithVote": "自由 + 投票",
     "modeFreeNoVote": "自由（投票なし）"
+  },
+  "errors": {
+    "title": "エラーが発生しました",
+    "description": "しばらくしてからもう一度お試しください",
+    "retry": "再試行",
+    "groupNotFound": "グループが見つかりません",
+    "groupNotFoundDesc": "削除されたか、リンクが無効です",
+    "backToGroups": "グループ一覧へ",
+    "offline": "オフラインです"
   }
 }

@@ -1,0 +1,31 @@
+Task: T30 - Playwright 설정 + 인증/그룹 E2E 테스트
+Date: 2026-05-26
+Command: npx playwright test --project=chromium
+
+Result: 10 passed (6.6s)
+
+Tests:
+  [chromium] e2e/auth.spec.ts > Authentication > login page loads with 4 sign-in options       PASSED
+  [chromium] e2e/auth.spec.ts > Authentication > signup form requires displayName               PASSED
+  [chromium] e2e/auth.spec.ts > Authentication > 4 locales return 200                          PASSED
+  [chromium] e2e/groups.spec.ts > Groups > group list page redirects unauthenticated users      PASSED
+  [chromium] e2e/groups.spec.ts > Groups > group creation page loads                           PASSED
+  [chromium] e2e/groups.spec.ts > Groups > invite code join page loads                         PASSED
+  [chromium] e2e/upload-vote.spec.ts > Photo Upload & Vote > (x4 tests)                        PASSED
+
+Files Created:
+  - playwright.config.ts          (baseURL + chromium + Mobile Chrome + webServer)
+  - e2e/fixtures.ts               (Firebase Auth Emulator helper)
+  - e2e/auth.spec.ts              (login 4 buttons, signup validation, 4 locales 200)
+  - e2e/groups.spec.ts            (unauthenticated redirect tests)
+  - .env.local                    (dummy Firebase creds for SSR init without crash)
+
+package.json scripts added:
+  "e2e": "playwright test"
+  "e2e:ui": "playwright test --ui"
+
+Notes:
+  - .env.local 없어 Firebase SSR 초기화 크래시 → 더미 자격증명으로 해결
+  - webServer: npm run build && npm start (프로덕션 빌드 기반)
+  - 비로그인 redirect: useAuthContext 클라이언트 기반 → client-side redirect 확인됨
+  - data-testid 검증: Input 컴포넌트 error prop → data-testid="error-displayName" ✓
