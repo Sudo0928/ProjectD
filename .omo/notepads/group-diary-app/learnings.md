@@ -26,3 +26,12 @@
 ## Wave 1 T1 Notes
 - Next.js 16 image config should use images.remotePatterns with firebasestorage.googleapis.com and a specific pathname like /v0/b/**.
 - Keep OPENAI_API_KEY server-only in .env.local.example; do not add any NEXT_PUBLIC_OPENAI_* key.
+
+## Documentation
+- README.md replaced with full Korean setup guide covering: prerequisites, Firebase project creation, console setup (Auth/Firestore/Storage/service account), env vars, CLI setup, Functions/Secret Manager, emulators (ports from firebase.json), dev/test/build/deploy commands, 첫 실행 체크리스트, 배포 전 체크리스트, troubleshooting, and security notes.
+
+## Documentation Corrections (follow-up)
+- .firebaserc was accidentally changed from `YOUR_FIREBASE_PROJECT_ID` to `diary-9b0cf` during README work — reverted to placeholder.
+- README Cloud Functions/OpenAI section incorrectly claimed `firebase functions:secrets:set` auto-injects into deployed Functions. Corrected: current code uses plain `process.env.OPENAI_API_KEY` (no defineSecret wiring). Documented two accurate options: (A) `functions/.env` dotenv file (works with current code, must not be committed), (B) Secret Manager + code change to declare secrets in onSchedule/onCall options.
+- Added Auth authorized domains setup step (Authentication > Settings >승인된 도메인).
+- Strengthened Apple sign-in caveat: requires Apple Developer account + Services ID + key before it works in production.
