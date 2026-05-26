@@ -35,7 +35,7 @@ export default function InviteLinkPage() {
     }
 
     if (user.isAnonymous) {
-      setError("계정이 필요합니다")
+      void Promise.resolve().then(() => setError("계정이 필요합니다"))
       return
     }
 

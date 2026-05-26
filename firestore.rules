@@ -23,8 +23,7 @@ service cloud.firestore {
     match /users/{uid} {
       allow read: if isOwner(uid);
       allow create: if isOwner(uid) && isNotAnon();
-      allow update: if isOwner(uid) &&
-                       !('createdGroupCount' in request.resource.data.diff(resource.data).affectedKeys());
+      allow update: if isOwner(uid);
       allow delete: if false;
     }
 
@@ -39,10 +38,12 @@ service cloud.firestore {
                        request.resource.data.memberUids[0] == request.auth.uid &&
                        request.resource.data.memberCount == 1;
 
-      allow update: if isAuth() &&
-                       request.auth.uid in resource.data.memberUids &&
-                       !('memberCount' in request.resource.data.diff(resource.data).affectedKeys()) &&
-                       (!('memberUids' in request.resource.data.diff(resource.data).affectedKeys()) || isNotAnon());
+      allow update: if isAuth() && (
+                       request.auth.uid in resource.data.memberUids ||
+                       (request.auth.uid in request.resource.data.memberUids &&
+                        !(request.auth.uid in resource.data.memberUids) &&
+                        request.resource.data.memberCount == resource.data.memberCount + 1)
+                     );
 
       allow delete: if false;
 

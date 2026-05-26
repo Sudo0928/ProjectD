@@ -39,6 +39,15 @@ export async function replacePhoto(
   const votesRef = collection(db, `${photoPath(groupId, date, userId)}/votes`)
   const dayRef = doc(db, dayPath(groupId, date))
 
+  const votesSnap = await getDocs(votesRef)
+  if (votesSnap.size > 0) {
+    const batch = writeBatch(db)
+    votesSnap.docs.forEach((voteDoc) => batch.delete(voteDoc.ref))
+    await batch.commit()
+  }
+
+  await new Promise((resolve) => setTimeout(resolve, 500))
+
   await runTransaction(db, async (tx) => {
     const [photoSnap, daySnap] = await Promise.all([tx.get(photoRef), tx.get(dayRef)])
 
@@ -56,13 +65,6 @@ export async function replacePhoto(
       uploadedAt: serverTimestamp(),
     })
   })
-
-  const votesSnap = await getDocs(votesRef)
-  if (votesSnap.size > 0) {
-    const batch = writeBatch(db)
-    votesSnap.docs.forEach((voteDoc) => batch.delete(voteDoc.ref))
-    await batch.commit()
-  }
 
   return url
 }

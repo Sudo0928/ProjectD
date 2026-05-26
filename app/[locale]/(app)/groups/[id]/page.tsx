@@ -62,10 +62,11 @@ export default function GroupTodayPage() {
    * todayStr - 그룹 timezone 기준 오늘 날짜 (YYYY-MM-DD)
    * - 그룹 로딩 전에는 null → 하위 effect들이 일찍 트리거되지 않도록 방어
    */
+  const groupTimezone = group?.timezone ?? null;
   const todayStr = useMemo(() => {
-    if (!group?.timezone) return null;
-    return formatInTimeZone(new Date(), group.timezone, "yyyy-MM-dd");
-  }, [group?.timezone]);
+    if (!groupTimezone) return null;
+    return formatInTimeZone(new Date(), groupTimezone, "yyyy-MM-dd");
+  }, [groupTimezone]);
 
   // 그룹 실시간 구독 + 멤버십 가드
   useEffect(() => {

@@ -60,8 +60,6 @@ export function LanguageSwitcher({ currentLocale }: LanguageSwitcherProps) {
         // DB 실패는 무시하고 클라이언트 라우팅은 진행 (UX 우선)
         console.error("[LanguageSwitcher] updateDoc failed:", err);
       }
-    } else {
-      document.cookie = `NEXT_LOCALE=${newLocale}; path=/; max-age=31536000; SameSite=Lax`;
     }
 
     startTransition(() => {

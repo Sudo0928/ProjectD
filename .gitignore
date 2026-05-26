@@ -42,6 +42,11 @@ functions/node_modules/
 # vercel
 .vercel
 
+# generated / debug artifacts
+.playwright-mcp/
+firestore-debug.log
+firebase-debug.log
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

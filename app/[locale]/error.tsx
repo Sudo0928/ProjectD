@@ -20,15 +20,14 @@ export default function GlobalError({
 }) {
 	const t = useTranslations("errors");
 
-	useEffect(() => {
-		// 프로덕션에서는 Sentry 등 에러 리포팅 서비스로 전송 (현재는 미연동)
-		// digest를 키로 서버 로그와 매칭. raw error.message는 사용자에게 노출하지 않음
-		if (process.env.NODE_ENV !== "production") {
-			// 개발 환경에서만 디버깅용 출력
-			// eslint-disable-next-line no-console
-			console.error("[GlobalError]", error.digest, error.message);
-		}
-	}, [error]);
+  useEffect(() => {
+    // 프로덕션에서는 Sentry 등 에러 리포팅 서비스로 전송 (현재는 미연동)
+    // digest를 키로 서버 로그와 매칭. raw error.message는 사용자에게 노출하지 않음
+    if (process.env.NODE_ENV !== "production") {
+      // 개발 환경에서만 디버깅용 출력
+      console.error("[GlobalError]", error.digest, error.message);
+    }
+  }, [error]);
 
 	return (
 		<div

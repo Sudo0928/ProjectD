@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { groupCreateSchema, groupJoinSchema } from '@/schemas/group'
+import { groupCreateSchema } from '@/schemas/group'
 import { signUpSchema } from '@/schemas/auth'
 import { voteSchema } from '@/schemas/vote'
 

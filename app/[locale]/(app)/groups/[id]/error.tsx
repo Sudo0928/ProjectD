@@ -20,12 +20,11 @@ export default function GroupPageError({
 }) {
 	const t = useTranslations("errors");
 
-	useEffect(() => {
-		if (process.env.NODE_ENV !== "production") {
-			// eslint-disable-next-line no-console
-			console.error("[GroupPageError]", error.digest, error.message);
-		}
-	}, [error]);
+  useEffect(() => {
+    if (process.env.NODE_ENV !== "production") {
+      console.error("[GroupPageError]", error.digest, error.message);
+    }
+  }, [error]);
 
 	return (
 		<div

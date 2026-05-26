@@ -1,5 +1,4 @@
 import { test, expect } from '@playwright/test'
-import path from 'path'
 
 /**
  * Wave 6 T31 - 사진 업로드 + 투표 통합 E2E
@@ -15,9 +14,6 @@ import path from 'path'
  *  - VoteButtons : vote-yes, vote-no
  *  - AppLayout  : app-loading (로딩 스피너)
  */
-
-// 픽스처 이미지 경로 (실제 업로드 테스트는 에뮬레이터 필요 → 경로만 선언)
-const _samplePhotoPath = path.join(__dirname, 'fixtures', 'sample-photo.jpg')
 
 test.describe('Photo Upload & Vote', () => {
   test('photo upload component is visible on today page (unauthenticated redirects)', async ({ page }) => {

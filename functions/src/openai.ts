@@ -85,7 +85,7 @@ async function generateWithRetry(dateISO: string, maxRetries = MAX_RETRIES): Pro
       }
 
       return parseThemeResponse(content);
-    } catch (err) {
+    } catch {
       if (attempt < maxRetries - 1) {
         await sleep(Math.pow(2, attempt) * RETRY_BASE_DELAY_MS);
       }

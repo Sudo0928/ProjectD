@@ -87,6 +87,17 @@
       "status": "completed",
       "ended_at": "2026-05-26T01:18:23.150Z",
       "elapsed_ms": 296496
+    },
+    "final-wave:f1": {
+      "task_key": "final-wave:f1",
+      "task_label": "F1",
+      "task_title": "**플랜 준수 감사** — `oracle`",
+      "session_id": "ses_19d0fb95dfferT8avkifeH0daN",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "started_at": "2026-05-26T01:26:36.562Z",
+      "status": "running",
+      "updated_at": "2026-05-26T07:15:53.253Z"
     }
   },
   "schema_version": 2,
@@ -96,7 +107,7 @@
       "active_plan": "C:/Users/duarl/Documents/ClaudeCode/ProjectD/.omo/plans/group-diary-app.md",
       "plan_name": "group-diary-app",
       "started_at": "2026-05-25T15:04:39.051Z",
-      "updated_at": "2026-05-26T01:18:23.150Z",
+      "updated_at": "2026-05-26T07:15:53.253Z",
       "session_ids": [
         "ses_1a11a6b0bffefKbqdGFxMFoCgW"
       ],
@@ -182,10 +193,21 @@
           "status": "completed",
           "ended_at": "2026-05-26T01:18:23.150Z",
           "elapsed_ms": 296496
+        },
+        "final-wave:f1": {
+          "task_key": "final-wave:f1",
+          "task_label": "F1",
+          "task_title": "**플랜 준수 감사** — `oracle`",
+          "session_id": "ses_19d0fb95dfferT8avkifeH0daN",
+          "agent": "Sisyphus-Junior",
+          "category": "quick",
+          "started_at": "2026-05-26T01:26:36.562Z",
+          "status": "running",
+          "updated_at": "2026-05-26T07:15:53.253Z"
         }
       }
     }
   },
   "active_work_id": "group-diary-app-legacy",
-  "updated_at": "2026-05-26T01:18:23.150Z"
+  "updated_at": "2026-05-26T07:15:53.253Z"
 }

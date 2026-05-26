@@ -15,7 +15,6 @@ export type TestUser = {
  */
 export async function createTestUser(user: TestUser): Promise<string> {
   const EMULATOR_HOST = process.env.FIREBASE_AUTH_EMULATOR_HOST ?? 'localhost:9099'
-  const PROJECT_ID = process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID ?? 'demo-project'
 
   const res = await fetch(
     `http://${EMULATOR_HOST}/identitytoolkit.googleapis.com/v1/accounts:signUp?key=fake-api-key`,
@@ -54,14 +53,10 @@ export async function deleteAllTestUsers(): Promise<void> {
 
 // 에뮬레이터 없이 실행 시 스킵하는 fixture
 export const test = base.extend<{ emulatorAvailable: boolean }>({
-  emulatorAvailable: async ({}, use) => {
+  emulatorAvailable: async ({}, setEmulatorAvailable) => {
     const EMULATOR_HOST = process.env.FIREBASE_AUTH_EMULATOR_HOST ?? 'localhost:9099'
-    try {
-      const res = await fetch(`http://${EMULATOR_HOST}/`, { signal: AbortSignal.timeout(1000) })
-      await use(res.ok)
-    } catch {
-      await use(false)
-    }
+    const res = await fetch(`http://${EMULATOR_HOST}/`, { signal: AbortSignal.timeout(1000) }).catch(() => null)
+    await setEmulatorAvailable(Boolean(res?.ok))
   },
 })
 
