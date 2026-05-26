@@ -108,7 +108,7 @@
       "active_plan": "C:/Users/duarl/Documents/ClaudeCode/ProjectD/.omo/plans/group-diary-app.md",
       "plan_name": "group-diary-app",
       "started_at": "2026-05-25T15:04:39.051Z",
-      "updated_at": "2026-05-26T11:14:29.190Z",
+      "updated_at": "2026-05-26T11:15:48.176Z",
       "session_ids": [
         "ses_1a11a6b0bffefKbqdGFxMFoCgW"
       ],
@@ -207,9 +207,15 @@
           "ended_at": "2026-05-26T11:14:29.190Z",
           "elapsed_ms": 35272628
         }
-      }
+      },
+      "ended_at": "2026-05-26T11:15:48.176Z",
+      "elapsed_ms": 72669125,
+      "status": "completed"
     }
   },
   "active_work_id": "group-diary-app-legacy",
-  "updated_at": "2026-05-26T11:14:29.190Z"
+  "updated_at": "2026-05-26T11:15:48.176Z",
+  "status": "completed",
+  "ended_at": "2026-05-26T11:15:48.176Z",
+  "elapsed_ms": 72669125
 }
